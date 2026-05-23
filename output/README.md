@@ -1,4 +1,3 @@
-@"
 # Claims Analytics Portfolio
 
 Healthcare insurance claims analysis using RFM scoring, clustering, and anomaly detection.
@@ -16,13 +15,13 @@ End-to-end analytics pipeline on synthetic health insurance claims data, simulat
 
 ## Structure
 
-\`\`\`
+```
 claims-analytics-portfolio/
 ├── data/                          # Generated synthetic claims
 ├── output/                        # Analysis results & visualizations
 ├── 01_generate_claims_data.py     # Synthetic data generator
 └── 02_rfm_scoring.py              # RFM segmentation analysis
-\`\`\`
+```
 
 ## Dataset
 
@@ -46,11 +45,11 @@ High-Risk segment shows ~5x higher average monetary value vs Low-Risk — valida
 
 ## How to Run
 
-\`\`\`bash
+```bash
 pip install pandas numpy matplotlib
 python 01_generate_claims_data.py
 python 02_rfm_scoring.py
-\`\`\`
+```
 
 ## Roadmap
 
@@ -62,5 +61,4 @@ python 02_rfm_scoring.py
 
 ## Author
 
-Baginda Syahputra — Associate Actuary | github.com/Barazan19
-"@ | Out-File -FilePath README.md -Encoding utf8
+Baginda Syahputra — Actuary Engineer | github.com/Barazan19
